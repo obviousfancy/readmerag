@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Agente Personal
+Comment=Chat local con tu agente personal en Ollama
+Exec=python3 /home/obviousfancy/agente_app/agente_app.py
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;
